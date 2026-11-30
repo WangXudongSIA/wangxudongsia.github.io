@@ -24,7 +24,7 @@ My research focuses on **Robotic Learning**, **Embodied AI**, and **Computer Vis
 
 <a href="https://ganvin-li.github.io/TuKA-pp/" target="_blank"> <img src="/assets/img/TuKA.png" alt="TuKA++"> </a>
 
-<h3> TuKA++: Multi-Factor Lifelong Embodied Navigation Learning with Tucker Adaptation<a href="https://ganvin-li.github.io/TuKA-pp/" target="_blank" style="font-size:16px; font-weight:normal; color:#1a73e8; margin-left:12px; text-decoration:none;"> [Project Page] </a> </h3>
+<h3> Self-RobEvolver, Lifelong Self-Evolving Robot Learning via Multi-Factor Tucker Adaptation<a href="https://ganvin-li.github.io/Self-RobEvolver" target="_blank" style="font-size:16px; font-weight:normal; color:#1a73e8; margin-left:12px; text-decoration:none;"> [Project Page] </a> </h3>
 
 </div>
 
